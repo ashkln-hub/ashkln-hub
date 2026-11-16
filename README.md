@@ -6,7 +6,7 @@ in den VAE (u. a. Maserati, Volkswagen, Stellantis), in Abstimmung mit Banken.
 
 Aktuell: IU-Weiterbildung „Python und Data Science im Finanzwesen“ (8 Einzelmodule aus dem B.Sc. FinTech, 40 ECTS, Ø 1,74 vorläufig, Abschluss 11/2026).
 
-**Ziel:** Einstieg als Junior Finanzanalyst, Controller (FP&A) oder Kreditanalyst in der Region Hannover, verfügbar ab 12/2026.
+**Ziel:** Einstieg als Junior Finanzanalyst, Controller (FP&A) oder Kreditanalyst in der Region Hannover, verfügbar ab 01/2027.
 
 ### Projekte
 
