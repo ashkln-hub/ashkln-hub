@@ -1,6 +1,6 @@
 ## Ashraf Al Keilani | Kredit- und Risikoanalyse | Finanzreporting | Datenanalyse
 
-Wirtschaftswissenschaftler (Banken und Versicherungen, ZAB-anerkannt) mit **CFA Level I**, **Datenanalyse in Python** (IU-Weiterbildung) sowie **SQL und Power BI** aus eigenen Projekten.
+Wirtschaftswissenschaftler (Banken und Versicherungen, ZAB-anerkannt) mit **bestandenen CFA-Level-1-Prüfungen**, **Datenanalyse in Python** (IU-Weiterbildung) sowie **SQL und Power BI** aus eigenen Projekten.
 Projekterfahrung in Kreditrisiko- und Finanzanalysen sowie Reporting. Praxis aus rund zehn Jahren Finanzierungs- und Leasingberatung im Fahrzeugvertrieb
 in den VAE (u. a. Maserati, Volkswagen, Stellantis), in Abstimmung mit Banken.
 
