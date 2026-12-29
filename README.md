@@ -6,8 +6,6 @@ in den VAE (u. a. Maserati, Volkswagen, Stellantis), in Abstimmung mit Banken.
 
 Abgeschlossen: IU-Weiterbildung „Python und Data Science im Finanzwesen“ (8 Einzelmodule aus dem B.Sc. FinTech, 40 ECTS, Ø 1,65, 02/2026 bis 10/2026).
 
-**Ziel:** Einstieg als Kreditanalyst, Risikoanalyst oder Junior Finanzanalyst (Reporting, Controlling) in Hannover, Braunschweig, Wolfsburg oder Hildesheim, verfügbar ab 01/2027.
-
 ### Projekte
 
 | Projekt | Inhalt | Werkzeuge |
